@@ -138,7 +138,7 @@ export class WeatherService {
             }
 
             // If we have less than 7 days, fill with the remaining days using pattern
-            while (forecastData.length < 7) {
+            while (forecastData.length < 5) {
                 const lastDay = forecastData[forecastData.length - 1];
                 if (!lastDay) break;
                 
