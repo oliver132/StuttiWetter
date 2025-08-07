@@ -126,3 +126,16 @@
 2025-08-03 17:52:25,818 - weather_service - INFO - Fetching weather data for Stuttgart...
 2025-08-03 17:52:25,862 - weather_service - INFO - Successfully fetched 7-day forecast for Stuttgart
 2025-08-03 17:52:26,285 - bot - INFO - Sent scheduled weather update to memes
+2025-08-07 15:13:06,131 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-08-07 15:13:06,136 - __main__ - INFO - Starting Stuttgart Weather Bot...
+2025-08-07 15:13:06,138 - discord.client - INFO - logging in using static token
+2025-08-07 15:13:06,953 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: 77bef530d310df0264e3c3fa898a4904).
+2025-08-07 15:13:08,989 - bot - INFO - StuttiWetterInfo#6116 has connected to Discord!
+2025-08-07 15:13:08,990 - bot - INFO - Bot is in 2 guilds
+2025-08-07 15:13:09,073 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-08-07 15:13:09,079 - apscheduler.scheduler - INFO - Added job "WeatherBot.send_scheduled_weather" to job store "default"
+2025-08-07 15:13:09,079 - apscheduler.scheduler - INFO - Scheduler started
+2025-08-07 15:13:09,079 - bot - INFO - Scheduled Sunday 21:00 weather updates (Berlin time)
+2025-08-07 15:20:03,466 - bot - INFO - Stuttgart weather command requested by salz9383 in aoe
+2025-08-07 15:20:03,687 - weather_service - INFO - Fetching weather data for Stuttgart...
+2025-08-07 15:20:03,726 - weather_service - INFO - Successfully fetched 7-day forecast for Stuttgart

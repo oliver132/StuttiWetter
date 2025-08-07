@@ -1,4 +1,4 @@
-modules = ["python-3.11"]
+modules = ["python-3.11", "nodejs-20"]
 
 [nix]
 channel = "stable-25_05"
@@ -13,12 +13,12 @@ author = "agent"
 
 [[workflows.workflow.tasks]]
 task = "workflow.run"
-args = "Discord Weather Bot"
+args = "Node.js Discord Bot"
 
 [[workflows.workflow]]
-name = "Discord Weather Bot"
+name = "Node.js Discord Bot"
 author = "agent"
 
 [[workflows.workflow.tasks]]
 task = "shell.exec"
-args = "pip install discord.py python-dotenv requests && python main.py"
+args = "npm run build && npm start"
